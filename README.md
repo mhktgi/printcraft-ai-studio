@@ -18,3 +18,11 @@ Color quantization changes colors; alpha is thresholded for vectorization. Indep
 
 ## Test
 `node test.cjs`
+
+V2 image tools: choose Image Enhancement Studio for brightness, contrast, saturation, warmth, grayscale, inversion, near-white removal, basic smoothing/sharpening, crop, rotate and flip. Upscale factor overrides print pixel dimensions; PNG PPI metadata uses selected PPI. Protected rectangle excludes color/filter adjustments, but crop/rotation/resizing still affect geometry. Upscaling uses browser interpolation, not neural AI. Browser end-to-end testing pending.
+
+## Mobile PWA
+Upload all root files to GitHub Pages. Open HTTPS site on Android Chrome and use Install app or Add to Home screen. On iOS Safari use Share > Add to Home Screen. Offline use requires initial successful caching. Mobile memory limits vary. Browser/device installation not tested.
+
+## Universal deployment
+Upload all files in this directory to the repository root. GitHub Pages: main / (root). Cloudflare Pages: no build command, output directory . . Android Chrome and iOS Safari support home-screen installation subject to browser support. Desktop browsers can use the site directly. Device memory limits apply.
