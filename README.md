@@ -26,3 +26,5 @@ Upload all root files to GitHub Pages. Open HTTPS site on Android Chrome and use
 
 ## Universal deployment
 Upload all files in this directory to the repository root. GitHub Pages: main / (root). Cloudflare Pages: no build command, output directory . . Android Chrome and iOS Safari support home-screen installation subject to browser support. Desktop browsers can use the site directly. Device memory limits apply.
+
+V5: responsive illustrated hero, quick tool navigation, drag and drop, animated UI with reduced-motion support.
