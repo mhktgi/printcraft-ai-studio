@@ -31,3 +31,12 @@ V5: responsive illustrated hero, quick tool navigation, drag and drop, animated 
 
 ## V6
 Light/dark studio navigation and illustrative pricing. Prices are sample USD values from the reference; annual totals have no discount. No checkout, authentication, subscription enforcement or credit ledger. Existing local processing engine unchanged.
+
+## V7 enhancement update
+Auto Enhance, Print clarity, Gentle portrait and Reset presets. Adaptive luminance stretch, separate edge-aware smoothing and thresholded sharpening. Original-size output is the default; select a larger factor or custom print size if required. This is classical processing, not neural super-resolution. Review text and barcode fidelity before printing. Pricing remains a preview.
+
+## V8 Professional Print Edition
+After panel resolution presets use the long edge, preserving aspect ratio. Custom print size uses cm and target PPI. Raster limit remains 100 MP / 32767 pixels per side; oversized choices show a warning and cannot be exported. PNG embeds effective PPI based on selected physical dimensions. Compare overlay is for uncropped artwork; cropped/rotated results may not align. SVG remains RGB and may contain protected raster regions. No CMYK, PDF/X, TIFF, bleed generation, neural AI or tiled export. Pricing remains a preview. Browser and physical print testing required.
+
+## V8.1 print enhancement update
+Dedicated Enhance Image for Printing tool and three one-click presets. Safe and label presets avoid global color/contrast changes; photo preset adds moderate contrast and saturation. All are classical filters, not AI. Protected rectangles still exclude filtering; resampling can change pixels. Existing long-edge output choices and browser limit remain. No browser or physical print validation performed.
