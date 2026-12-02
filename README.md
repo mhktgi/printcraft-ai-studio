@@ -40,3 +40,6 @@ After panel resolution presets use the long edge, preserving aspect ratio. Custo
 
 ## V8.1 print enhancement update
 Dedicated Enhance Image for Printing tool and three one-click presets. Safe and label presets avoid global color/contrast changes; photo preset adds moderate contrast and saturation. All are classical filters, not AI. Protected rectangles still exclude filtering; resampling can change pixels. Existing long-edge output choices and browser limit remain. No browser or physical print validation performed.
+
+## V8.2 update
+Visible version marker; new service worker cache, immediate activation and fresh network requests. Upload all files to repository root. If an old page remains, use Ctrl+Shift+R or clear site data. Existing processing engine unchanged.
