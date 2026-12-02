@@ -43,3 +43,8 @@ Dedicated Enhance Image for Printing tool and three one-click presets. Safe and 
 
 ## V8.2 update
 Visible version marker; new service worker cache, immediate activation and fresh network requests. Upload all files to repository root. If an old page remains, use Ctrl+Shift+R or clear site data. Existing processing engine unchanged.
+
+V8.3: replaces single-scale RGB sharpening with bounded multi-scale luminance detail enhancement, neutral color presets, larger previews and versioned scripts. Classical processing, not neural super-resolution. Test on original photographs; missing detail cannot be recovered reliably. Browser and physical print tests pending.
+
+## V9 neural edition
+GitHub Pages serves the traditional tools only. AI is explicitly unavailable there; no fake AI fallback. To run real AI locally, install Python 3 and `python -m pip install Pillow`, obtain the official Real-ESRGAN NCNN Vulkan release from https://github.com/xinntao/Real-ESRGAN/releases (appropriate OS), extract executable and models, set REALESRGAN_EXE to its absolute path (including .exe on Windows) and REALESRGAN_MODELS to models directory. Run `python local_server.py` and open http://127.0.0.1:8765. Vulkan-compatible hardware/drivers required. Model and runtime not bundled. Check upstream licenses before commercial distribution. The server is loopback-only, not a production SaaS backend. AI uses 4x neural reconstruction, then resizes to selected output; no guarantee of original details. Input max 6.25 MP, 30 MB; output max 100 MP. Text/barcode/transparent art should use traditional modes. AI cancellation stops browser waiting, not the server subprocess. Neural inference and browser end-to-end not tested here. Pricing remains illustrative. No payment or CMYK support.
